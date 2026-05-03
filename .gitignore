@@ -1,0 +1,19 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Runtime data. Use sample_data as templates.
+data/*.csv
+Code/deeds.csv
+Code/results.csv
+Code/students.csv
+
+# Local legacy/private drafts from the original project.
+anotherone.py
+asdf.py
+finalll.py
+withoutexport.py
+Code/arial.ttf
+circle_report_full.png
